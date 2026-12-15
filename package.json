@@ -31,18 +31,18 @@
     "@octokit/core": "7.0.8",
     "@octokit/plugin-throttling": "11.0.5",
     "@probot/octokit-plugin-config": "4.1.0",
-    "zod": "4.6.5"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@octokit/types": "18.0.0",
+    "@octokit/types": "19.0.0",
     "@total-typescript/ts-reset": "0.6.1",
     "@types/node": "26.6.12",
-    "@vitest/coverage-v8": "5.0.1",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "^0.28.2",
-    "prettier": "3.9.9",
+    "prettier": "3.10.3",
     "ts-node": "10.9.2",
     "typescript": "7.0.2",
-    "vite": "^8.3.0",
-    "vitest": "5.0.1"
+    "vite": "^8.4.3",
+    "vitest": "5.1.2"
   }
 }
